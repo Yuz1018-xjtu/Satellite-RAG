@@ -1,0 +1,15 @@
+# Local secrets
+.env
+.env.*
+# Local environments and weights
+.venv/
+venv/
+models/
+# Python and IDE files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+# Keep original results tracked, not generated reruns
+results/*_rerun_*.json
